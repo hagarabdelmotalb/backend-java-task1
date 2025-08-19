@@ -1,0 +1,77 @@
+{
+	"info": {
+		"_postman_id": "886b4838-64d2-41e7-9767-45ed30f7b228",
+		"name": "Spring one test",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40439095",
+		"_collection_link": "https://hagar9-6517.postman.co/workspace/New-Team-Workspace~c723ea9d-1934-4350-9392-76fd8a653520/collection/40439095-886b4838-64d2-41e7-9767-45ed30f7b228?action=share&source=collection_link&creator=40439095"
+	},
+	"item": [
+		{
+			"name": "helloworldAPI",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/home",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"home"
+					]
+				},
+				"description": "Title : helloworlAPI\n\ndescription : retun a simple hello world"
+			},
+			"response": [
+				{
+					"name": "helloworldAPI",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/home",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"home"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "plain",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "text/plain;charset=UTF-8"
+						},
+						{
+							"key": "Content-Length",
+							"value": "11"
+						},
+						{
+							"key": "Date",
+							"value": "Tue, 19 Aug 2025 02:11:32 GMT"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=60"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "hello world"
+				}
+			]
+		}
+	]
+}
